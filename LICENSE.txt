@@ -1,0 +1,85 @@
+y3-mcp 软件许可协议（闭源免费试用版）
+y3-mcp Proprietary License (Free Trial for Teams)
+
+版权所有 (c) 2026 y3-mcp / BAIMOoo。保留所有权利。
+Copyright (c) 2026 y3-mcp / BAIMOoo. All rights reserved.
+
+重要提示：请在使用本软件前仔细阅读本协议。若您对本协议任何条款
+不予同意，请勿安装或使用本软件。安装、复制或在开发工作中使用
+本软件，即表示您接受本协议的约束。
+
+1. 授权范围
+本软件为闭源二进制软件。版权方授予获授权的合作开发团队一项非独占、
+不可转让、不可再许可的免费使用权：仅在团队内部的开发电脑上安装并
+用于 Y3 地图与项目的开发、调试与验证。本授权仅限团队内部使用，
+不构成对软件所有权、源代码或著作财产权的转让。
+
+2. 限制条款
+2.1 禁止反编译、逆向工程、反汇编，或以其他方式试图获取本软件的
+源代码或内部实现；适用法律明确允许的互操作所必需行为除外。
+
+2.2 禁止移除、遮蔽或篡改本软件所附的版权声明、许可声明及第三方
+开源声明。
+
+2.3 未经版权方事先书面许可，禁止出售、出租、出借、再许可本软件，
+禁止将本软件或其组成部分打包进自有产品进行转售、再发布或对外
+分发，禁止将其作为独立产品或服务向第三方提供。
+
+3. 使用范围、责任与声明
+3.1 本软件仅限单人本机开发使用。本许可不授权、也不担保将本软件
+部署为远端服务向多方开放使用，不提供跨机共享、集中部署或远端
+访问方面的可用性担保。使用者如需上述使用形态，应另行取得版权方
+书面许可。
+
+3.2 本软件按现状（AS IS）提供。版权方不作任何明示或默示担保，
+包括但不限于适销性、特定用途适用性、不侵权，以及持续可用性或
+与特定工程、环境兼容等担保。
+
+3.3 使用者应自行负责工程管理：使用前请对地图与项目工程做好
+版本控制与备份，并定期备份。版权方对因使用或无法使用本软件
+而产生的工程损坏、数据丢失或间接、附带、后果性损失，在法律允许
+的范围内不承担责任。
+
+4. 第三方组件
+本软件包含或引用第三方开源组件，包括内嵌的 lua-language-server
+及若干开源库。相关权利归各自权利人所有，详见随附的
+THIRD_PARTY_NOTICES.md。本协议不改变任何第三方组件各自的许可
+条款；就该等组件而言，以其自身许可为准。
+
+5. 终止与更新
+使用者违反本协议限制条款的，本授权自动终止，使用者应停止使用
+并删除本软件副本。版权方可能不时更新本软件及本协议；继续使用
+更新版本即视为接受更新后的条款。如需书面许可、商务授权或技术
+支持信息，请联系版权方（见随附文件）。
+
+----------------------------------------------------------------------
+English Summary (abridged; the Chinese text above controls)
+
+This is proprietary, closed-source binary software, Copyright (c) 2026
+y3-mcp / BAIMOoo. Authorized partner development teams may install and
+use it free of charge, internally and on their own development machines,
+to develop and test Y3 maps and projects. This is a non-exclusive,
+non-transferable, non-sublicensable right of use only; no ownership or
+source-code rights are transferred.
+
+You may not decompile, reverse engineer or disassemble the software
+(except interoperability acts expressly permitted by applicable law),
+remove or alter any copyright, license or third-party notices, or --
+without prior written permission -- sell, rent, sublicense, resell,
+republish or otherwise distribute the software or parts of it, whether
+alone or packaged into your own product.
+
+Use is for a single user on a single local machine only. This license
+does not authorize or warrant use as a remotely hosted service, or
+cross-machine or shared deployment; obtain written permission for such
+use. The software is provided AS IS, without warranties of any kind,
+express or implied, including merchantability, fitness for a particular
+purpose, non-infringement, availability and compatibility. Keep your
+own projects under version control and back them up regularly; to the
+extent permitted by law, the copyright holder is not liable for project
+or data loss or for indirect, incidental or consequential damages
+arising from use or inability to use the software.
+
+Third-party open-source components are included under their own
+licenses; see THIRD_PARTY_NOTICES.md. Breach of these restrictions
+terminates this license automatically.
