@@ -2,7 +2,7 @@
 
 <img src="assets/icons/y3-mcp-social-preview.png" alt="Y3-MCP — 让 AI 不止会写 Y3 代码" width="100%">
 
-[![Release](https://img.shields.io/github/v/release/BAIMOoo/y3-mcp-releases?label=Release&color=2563eb)](https://github.com/BAIMOoo/y3-mcp-releases/releases/latest) [![Windows x64](https://img.shields.io/badge/Windows%20x64-0284c7)](https://github.com/BAIMOoo/y3-mcp-releases/releases/latest) [![Clients](https://img.shields.io/badge/Claude%20%C2%B7%20Codex%20%C2%B7%20Antigravity%20%C2%B7%20Cursor-db2777)](https://github.com/BAIMOoo/y3-mcp-releases/releases/latest) [![License: Free Trial](https://img.shields.io/badge/Free%20Trial-16a34a)](LICENSE.txt)
+[![Release](https://img.shields.io/github/v/release/BAIMOoo/y3-mcp-releases?label=Release&color=2563eb)](https://github.com/BAIMOoo/y3-mcp-releases/releases/latest) [![Windows x64](https://img.shields.io/badge/Windows%20x64-0284c7)](https://github.com/BAIMOoo/y3-mcp-releases/releases/latest) [![Clients](https://img.shields.io/badge/Claude%20%C2%B7%20Codex%20%C2%B7%20Antigravity%20%C2%B7%20Cursor-db2777)](https://github.com/BAIMOoo/y3-mcp-releases/releases/latest) [![License: Free Use](https://img.shields.io/badge/Free%20Use-16a34a)](LICENSE.txt)
 
 **让 AI 不止会写 Y3 代码——直接改工程、后台跑实机、出错秒定位。**
 

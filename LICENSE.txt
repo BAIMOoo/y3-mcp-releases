@@ -1,5 +1,5 @@
-y3-mcp 软件许可协议（闭源免费试用版）
-y3-mcp Proprietary License (Free Trial for Teams)
+y3-mcp 软件许可协议（闭源免费使用版）
+y3-mcp Proprietary License (Free for Individual & Team Use)
 
 版权所有 (c) 2026 y3-mcp / BAIMOoo。保留所有权利。
 Copyright (c) 2026 y3-mcp / BAIMOoo. All rights reserved.
@@ -8,11 +8,24 @@ Copyright (c) 2026 y3-mcp / BAIMOoo. All rights reserved.
 不予同意，请勿安装或使用本软件。安装、复制或在开发工作中使用
 本软件，即表示您接受本协议的约束。
 
-1. 授权范围
-本软件为闭源二进制软件。版权方授予获授权的合作开发团队一项非独占、
-不可转让、不可再许可的免费使用权：仅在团队内部的开发电脑上安装并
-用于 Y3 地图与项目的开发、调试与验证。本授权仅限团队内部使用，
-不构成对软件所有权、源代码或著作财产权的转让。
+1. 授权范围与产出物归属
+1.1 软件使用权：本软件为闭源二进制软件。版权方授予个人开发者及
+开发团队一项非独占、不可转让、不可再许可的免费使用权：可在本人
+或团队成员各自的本地开发电脑上安装并免费用于 Y3 地图与项目的
+开发、调试与验证，个人与团队正常单机开发无需另行申请授权。本授
+权不构成对本软件所有权、源代码或著作财产权的转让。
+
+1.2 原创地图与商用归属：开发者使用本软件创作的原创 Y3 地图、
+游戏内容、工程配置及脚本（统称「用户作品」）的知识产权归开发者
+及相关权利人所有。开发者可将用户作品正常上线至 KK 对战平台或其
+他合法渠道，进行免费发布或商业化运营（包括含付费内容），无需就
+用户作品本身向版权方另行取得商务授权。
+
+1.3 随地图发布的文件：本软件不会将闭源二进制程序或专有运行时
+打包进用户作品。开发过程中经本软件协助生成或修改的地图配置、资
+源与脚本，开发者可随用户作品一同发布，无需保留本软件的版权声
+明；若工程中引入了第三方开源组件（如 y3-lualib 等），应遵循对
+应第三方组件各自的许可协议。
 
 2. 限制条款
 2.1 禁止反编译、逆向工程、反汇编，或以其他方式试图获取本软件的
@@ -28,8 +41,8 @@ Copyright (c) 2026 y3-mcp / BAIMOoo. All rights reserved.
 3. 使用范围、责任与声明
 3.1 本软件仅限单人本机开发使用。本许可不授权、也不担保将本软件
 部署为远端服务向多方开放使用，不提供跨机共享、集中部署或远端
-访问方面的可用性担保。使用者如需上述使用形态，应另行取得版权方
-书面许可。
+访问方面的可用性担保。使用者如需上述超范围使用形态，应另行取得
+版权方书面许可。
 
 3.2 本软件按现状（AS IS）提供。版权方不作任何明示或默示担保，
 包括但不限于适销性、特定用途适用性、不侵权，以及持续可用性或
@@ -49,25 +62,38 @@ THIRD_PARTY_NOTICES.md。本协议不改变任何第三方组件各自的许可
 5. 终止与更新
 使用者违反本协议限制条款的，本授权自动终止，使用者应停止使用
 并删除本软件副本。版权方可能不时更新本软件及本协议；继续使用
-更新版本即视为接受更新后的条款。如需书面许可、商务授权或技术
-支持信息，请联系版权方（见随附文件）。
+更新版本即视为接受更新后的条款。如需超出本协议范围的书面许可、
+定制商务授权或技术支持信息，请联系版权方（见随附文件）。
 
 ----------------------------------------------------------------------
 English Summary (abridged; the Chinese text above controls)
 
 This is proprietary, closed-source binary software, Copyright (c) 2026
-y3-mcp / BAIMOoo. Authorized partner development teams may install and
-use it free of charge, internally and on their own development machines,
-to develop and test Y3 maps and projects. This is a non-exclusive,
+y3-mcp / BAIMOoo. Individual developers and development teams may
+install and use it free of charge on their own local development
+machines to develop, debug, and verify Y3 maps and projects, without
+applying for separate authorization. This is a non-exclusive,
 non-transferable, non-sublicensable right of use only; no ownership or
-source-code rights are transferred.
+source-code rights in the software are transferred.
+
+Original Y3 maps, game content, project configs, and scripts created
+with this software ("User Works") belong to their respective developers
+and rights holders. You may publish and commercially monetize User Works
+(including paid content) on the KK Platform or other lawful channels
+without obtaining an additional commercial license from the copyright
+holder. This software does not bundle closed-source binaries or a
+proprietary runtime into User Works; map configs, assets, and scripts
+generated or edited with its assistance may be distributed with your
+User Works without retaining y3-mcp copyright notices (any third-party
+open-source components such as y3-lualib remain subject to their own
+licenses).
 
 You may not decompile, reverse engineer or disassemble the software
 (except interoperability acts expressly permitted by applicable law),
-remove or alter any copyright, license or third-party notices, or --
-without prior written permission -- sell, rent, sublicense, resell,
-republish or otherwise distribute the software or parts of it, whether
-alone or packaged into your own product.
+remove or alter any copyright, license or third-party notices on the
+software, or -- without prior written permission -- sell, rent,
+sublicense, resell, republish or otherwise distribute the software or
+parts of it, whether alone or packaged into your own product.
 
 Use is for a single user on a single local machine only. This license
 does not authorize or warrant use as a remotely hosted service, or
