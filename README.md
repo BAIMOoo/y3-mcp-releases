@@ -19,7 +19,7 @@
 | 工程直改 | 物编、UI、资源与配置离线直改（`project_config` 支持离线配置项目平台道具与本地测试模拟库存），改完重建 `.gmp` 生效；外放 v73/V1 工程的原生单特效 ZIP 可离线批量导入与更新，直接写入工程根散表生效、不改 `.gmp`（活动 V2 布局直接拒绝） |
 | 后台实机自测 | 默认隐藏桌面零抢焦启动且进程默认自动静音（不影响系统主音量），执行 Lua、点击交互、截图与日志一次完成 |
 | 秒级诊断与隔离 | 离线 LuaLS 体检与工程校验，多 Worktree 隔离互不干扰 |
-| KK 测试版发布辅助 | 提供 `y3-mcp publish` / `y3-mcp publish browser` 命令行与升级后的分层多文件 `y3-kk-publish` 指南（`SKILL.md` + 7 本参考分册，覆盖 `maptest`/测试大厅/正式上线三阶段可用性与 25 条不可逆防踩坑红线，由 `y3-mcp setup` 自动安装与平滑升级），在用户确认后配合本机外放版编辑器上传测试版本并用独立浏览器零抢焦配置 KK 作者之家，默认不自动提审上架 |
+| KK 测试版发布辅助 | `y3-mcp publish` 可独立预检，在用户确认后配合本机外放版编辑器上传测试版本，默认不自动提审上架。`y3-mcp publish browser` 可检测独立浏览器环境、辅助登录 KK 作者之家。`y3-mcp setup` 自动安装和更新 `y3-kk-publish` 指南（`SKILL.md` + 7 本参考分册，覆盖 `maptest`/测试大厅/正式上线三阶段可用性与 25 条不可逆红线） |
 | 托盘与免登录反馈 | 常驻托盘与本机控制面板（`/ui`），反馈页免 GitHub 账号 |
 
 <a id="control-panel"></a>
@@ -58,7 +58,9 @@ y3-mcp update --check   # 仅检查是否有新版本（不下载、不改动任
 y3-mcp update           # 下载新版本并完成替换
 ```
 
-更新会停止当前后台服务并替换程序文件，完成后重启 AI 助手客户端；也可从发布页下载新版安装器双击覆盖安装。托盘检测到新版本时，图标会亮绿点角标提醒，不会静默安装。
+从 v0.7.4 起，`y3-mcp update` 和安装器在标准安装升级成功后，会尝试为已登记且仍启用的 AI 助手自动刷新受管 Skill，不切换 MCP / CLI 模式，也不覆盖自建 Skill。更新会停止当前后台服务；也可下载新版安装器双击覆盖安装。托盘提示有新版本时不会静默安装。
+
+**从旧版首次升级？** 打开新版控制面板 `/ui`，看到缺失或版本落后的提示时点「一键修复」，或执行 `y3-mcp setup --refresh-skills`，然后**重启 AI 助手客户端**。Skill 刷新告警不表示程序升级失败。
 
 <a id="feedback"></a>
 
@@ -83,6 +85,8 @@ y3-mcp update           # 下载新版本并完成替换
 <details>
 <summary><strong>其他 MCP 客户端（Cursor / Windsurf 等）</strong></summary>
 
+打开控制面板「AI 工具接入」，在 Cursor / Windsurf 卡片点「Prompt 复制」，将接入说明直接粘贴给客户端 Agent。也可点「复制 MCP 配置」或「复制只读命令」手动接入。控制面板不会自动修改这些客户端的设置。
+
 在客户端的 MCP 配置中加入以下 Stdio 配置（可直接使用 `%LOCALAPPDATA%` 写法；若客户端不支持该占位符，请换成实际绝对路径）：
 
 ```json
@@ -96,7 +100,29 @@ y3-mcp update           # 下载新版本并完成替换
 }
 ```
 
+发布和反馈是 CLI 能力，不是 MCP 工具。即使客户端不支持安装 Skill，也能直接在终端读取和程序同版本的规则（仅输出文本，不写入文件；可加 `--json`）：
+
+```powershell
+y3-mcp skills show publish
+y3-mcp skills show publish --ref 01   # 分册 01 至 07
+y3-mcp skills show feedback
+```
+
 也可以使用 Streamable HTTP 方式（服务运行期间可用）：`http://127.0.0.1:18770/mcp`。
+
+</details>
+
+<details>
+<summary><strong>KK 发布预检与新建作品对账</strong></summary>
+
+发布前运行 `y3-mcp publish status --project <dir>` 做独立预检。它会检查编辑器连接与版本、是否仅有一个实例且打开了目标工程、KK 登录与账号关联、编辑器空闲状态、未保存编辑、存档槽及所有关卡的 `.gmp` 是否最新。编辑器离线或探测超时也算未通过。若 `data.preflightReady` 为 `false`，按 `data.blockingIssues` 逐项处理。
+
+扫码登录窗口和编辑器原生弹窗需人工操作。`profileInitialized` 仅表示本地浏览器配置文件存在，不代表 KK 登录仍有效。
+
+**新建作品（`--target new`）不要直接重传。** 上传中断、未取得数字地图 ID 或收尾失败（`UPLOAD_FINALIZATION_FAILED`）后，当前发布档案会阻止再次上传。请先到 KK 作者之家对账，使用命名档案时保留原 `--profile`：
+
+- 已创建作品：用 `y3-mcp publish init --project <dir> --target update --map-id <ID>` 补录数字 ID，后续按更新处理。
+- 仅在确认未创建作品后，才用 `y3-mcp publish init --project <dir> --clear-reconciliation-block` 解除阻断。
 
 </details>
 
